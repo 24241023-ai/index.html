@@ -1,0 +1,385 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Magic | Maquillaje Profesional en León, Guanajuato.</title>
+    <style>
+        :root {
+            --rosa-claro: #fff5f8;
+            --rosa-medio: #f8c2d8;
+            --rosa-acento: #e0a6c0;
+            --vino: #5a2b45;
+            --dorado: #d4af37;
+            --blanco: #ffffff;
+            --texto: #444;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', 'Segoe UI', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--rosa-claro);
+            color: var(--texto);
+            line-height: 1.8;
+        }
+
+        /* Encabezado con efecto de cristal */
+        header {
+            background: linear-gradient(rgba(248, 194, 216, 0.9), rgba(248, 194, 216, 0.9)), 
+                        url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 100px 20px;
+            text-align: center;
+            color: var(--vino);
+        }
+
+        header h1 {
+            font-size: 4rem;
+            margin-bottom: 10px;
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+
+        /* Navegación Refinada */
+        nav {
+            background-color: var(--vino);
+            padding: 5px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            display: block;
+            font-weight: 500;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--rosa-medio);
+        }
+
+        /* Secciones Generales */
+        .seccion {
+            padding: 100px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            color: var(--vino);
+            margin-bottom: 50px;
+            text-align: center;
+            font-size: 2.8rem;
+            font-family: 'Playfair Display', serif;
+        }
+
+        h2::after {
+            content: '';
+            width: 80px;
+            height: 3px;
+            background: var(--rosa-medio);
+            display: block;
+            margin: 15px auto;
+        }
+
+        /* Grid de Servicios */
+        .servicios-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+        }
+
+        .servicio-card {
+            background: var(--blanco);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+            transition: 0.4s;
+            border: 1px solid rgba(248, 194, 216, 0.3);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .servicio-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 20px 40px rgba(90, 43, 69, 0.1);
+        }
+
+        .servicio-card img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+        }
+
+        .servicio-info {
+            padding: 30px;
+            text-align: center;
+            flex-grow: 1;
+        }
+
+        .precio {
+            display: inline-block;
+            color: var(--vino);
+            font-size: 1.4rem;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+
+        /* Sección Sobre Nosotros (Extendida) */
+        .nosotros-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .nosotros-texto {
+            font-size: 1.1rem;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        .stat-item h4 {
+            font-size: 2rem;
+            color: var(--vino);
+        }
+
+        /* Formulario y Contacto */
+        .contacto-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            background: white;
+            padding: 50px;
+            border-radius: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        .formulario-contacto input, .formulario-contacto textarea, .formulario-contacto select {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            outline: none;
+        }
+
+        .btn-enviar {
+            background-color: var(--vino);
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            width: 100%;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-enviar:hover {
+            background-color: #7a3b5d;
+        }
+
+        /* Testimonios */
+        .testimonios {
+            background-color: #fcecf2;
+            padding: 80px 20px;
+        }
+
+        .testimonio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .testimonio-item {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            font-style: italic;
+            position: relative;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--vino);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .social-link {
+            color: var(--rosa-medio);
+            font-size: 1.5rem;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+
+        /* Responsivo */
+        @media (max-width: 850px) {
+            .nosotros-content, .contacto-wrapper {
+                grid-template-columns: 1fr;
+            }
+            header h1 { font-size: 2.5rem; }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>Love Magic</h1>
+        <p>Expertas en Resaltar tu Esencia | León, Guanajuato</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#nosotros">Experiencia</a></li>
+            <li><a href="#testimonios">Testimonios</a></li>
+            <li><a href="#faq">Preguntas</a></li>
+            <li><a href="#contacto">Citas</a></li>
+        </ul>
+    </nav>
+
+    <section id="inicio" class="seccion">
+        <h2>Donde la Belleza Muestra el ser de uno</h2>
+        <div style="text-align: center; max-width: 800px; margin: 0 auto;">
+            <p style="font-size: 1.3rem; color: #555;">En <strong>Love Magic</strong>, no solo aplicamos maquillaje; diseñamos una experiencia de confianza y empoderamiento para cada mujer que visita nuestro estudio en León.</p>
+            <p style="margin-top: 20px;">Utilizamos técnicas de visagismo avanzado para asegurar que cada trazo favorezca tus facciones únicas, garantizando durabilidad de hasta 16 horas.</p>
+        </div>
+    </section>
+
+    <section id="servicios" class="seccion" style="background-color: #fff;">
+        <h2>Nuestras Especialidades</h2>
+        <div class="servicios-container">
+            <div class="servicio-card">
+                <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=500&q=80" alt="Maquillaje Social">
+                <div class="servicio-info">
+                    <h3>Maquillaje Social Premium</h3>
+                    <p>Ideal para graduaciones, galas o eventos nocturnos. Incluye preparación de piel y pestañas de gama alta.</p>
+                    <span class="precio">$550 - $750</span>
+                </div>
+            </div>
+            <div class="servicio-card">
+                <img src="https://images.unsplash.com/photo-1519244703995-f4e0f30006d5?auto=format&fit=crop&w=500&q=80" alt="Maquillaje Novias">
+                <div class="servicio-info">
+                    <h3>Novias & XV Años</h3>
+                    <p>Un servicio integral que incluye prueba de diseño, sellado blindado a prueba de sudor y lágrimas, y kit de retoque.</p>
+                    <span class="precio">Desde $1,200</span>
+                </div>
+            </div>
+            <div class="servicio-card">
+                <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=500&q=80" alt="Editorial">
+                <div class="servicio-info">
+                    <h3>Editorial & Fotografía</h3>
+                    <p>Maquillaje de alta definición (HD) diseñado específicamente para cámaras profesionales y luces de estudio.</p>
+                    <span class="precio">$800+</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="nosotros" class="seccion">
+        <div class="nosotros-content">
+            <div class="nosotros-img">
+                <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=600&q=80" alt="Jeramel" style="width: 100%; border-radius: 20px; box-shadow: 20px 20px 0px var(--rosa-medio);">
+            </div>
+            <div class="nosotros-texto">
+                <h2>Liderazgo y Pasión</h2>
+                <p><strong>Jeramel</strong>, fundadora de Love Magic, ha dedicado más de una década a perfeccionar el arte del maquillaje. Con una formación única que combina la <strong>precisión de la ingeniería</strong> con la creatividad artística, ha logrado un método de trabajo eficiente y resultados impecables.</p>
+                <p style="margin-top: 15px;">Nuestro equipo no solo está certificado nacionalmente, sino que nos mantenemos en constante actualización con las tendencias internacionales (Clean Girl Look, Foxy Eyes, Cut Crease, etc.).</p>
+                
+                <div class="stats">
+                    <div class="stat-item"><h4>10+</h4><p>Años</p></div>
+                    <div class="stat-item"><h4>1.5k</h4><p>Clientes</p></div>
+                    <div class="stat-item"><h4>100%</h4><p>Higiene</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonios" class="testimonios">
+        <h2>Lo que dicen nuestras clientas</h2>
+        <div class="testimonio-grid">
+            <div class="testimonio-item">"El maquillaje me duró toda la boda, incluso después de bailar toda la noche. ¡Jeramel es una artista!"<br><strong>- Andrea M.</strong></div>
+            <div class="testimonio-item">"Me encantó que respetaron mi estilo natural pero me hicieron ver radiante. Súper puntuales."<br><strong>- Sofía G.</strong></div>
+            <div class="testimonio-item">"Los productos que usan son de excelente calidad, no me causaron ninguna reacción en mi piel sensible."<br><strong>- Lucía R.</strong></div>
+        </div>
+    </section>
+
+    <section id="faq" class="seccion">
+        <h2>Preguntas Frecuentes</h2>
+        <div style="max-width: 800px; margin: 0 auto;">
+            <details style="padding: 15px; border-bottom: 1px solid var(--rosa-medio); cursor: pointer;">
+                <summary><strong>¿Con cuánto tiempo debo agendar?</strong></summary>
+                <p>Para eventos sociales, recomendamos 2 semanas. Para novias, al menos 3 meses de anticipación.</p>
+            </details>
+            <details style="padding: 15px; border-bottom: 1px solid var(--rosa-medio); cursor: pointer;">
+                <summary><strong>¿Realizan servicio a domicilio?</strong></summary>
+                <p>Sí, contamos con servicio a domicilio en León y zonas aledañas con un cargo extra dependiendo de la ubicación.</p>
+            </details>
+            <details style="padding: 15px; border-bottom: 1px solid var(--rosa-medio); cursor: pointer;">
+                <summary><strong>¿Qué marcas de productos utilizan?</strong></summary>
+                <p>Trabajamos exclusivamente con marcas profesionales como MAC, Sephora, Anastasia Beverly Hills y Kryolan.</p>
+            </details>
+        </div>
+    </section>
+
+    <section id="contacto" class="seccion">
+        <h2>Reserva tu Cita</h2>
+        <div class="contacto-wrapper">
+            <div class="formulario-contacto">
+                <form onsubmit="enviarWhatsApp(event)">
+                    <input type="text" id="nombre" placeholder="Tu Nombre Completo" required>
+                    <input type="email" id="correo" placeholder="Correo Electrónico" required>
+                    <input type="date" id="fecha" required>
+                    <select id="servicio" required>
+                        <option value="">Selecciona el servicio</option>
+                        <option value="Social">Social</option>
+                        <option value="Novia / XV Años">Novia / XV Años</option>
+                        <option value="Automaquillaje">Automaquillaje</option>
+                    </select>
+                    <textarea id="detalles" rows="4" placeholder="Cuéntanos sobre tu evento..."></textarea>
+                    <button type="submit" class="btn-enviar">Solicitar Disponibilidad</button>
+                </form>
+            </div>
+            <div class="contacto-info-directa" style="display: flex; flex-direction: column; justify-content: center;">
+                <p><strong>Ubicación:</strong> Av. Balcones de la Joya, Balcón de los Pinzones 1
